@@ -11,6 +11,8 @@ A full-game Christmas ROM hack for *Castlevania* on NES. All six blocks and 18 s
 - **Castlevania Christmas** adds NES arrangements of carols to the title, castle intro, stages, and boss fights. The title plays “We Three Kings,” the castle intro plays a slow “Jingle Bells” in C minor, and the shared boss cue plays “Carol of the Bells.”
 - **Castlevania Christmas (No Music Change)** keeps the original soundtrack with the same holiday graphics.
 
+In the carol edition, Santa Dracula fights to “Good King Wenceslas” in D minor, Krampus gets “Dance of the Sugar Plum Fairy,” and “Silent Night” plays over the credits.
+
 Apply one IPS patch to a clean, headered *Castlevania (USA)* PRG0 NES ROM. Open the patched copy in an NES emulator. The ZIP includes both patches and the [readme](readme.txt), which lists the ROM checksums and the full carol track list.
 
 ## Screenshots

@@ -35,9 +35,12 @@ Carol soundtrack
   Ice caverns                   We Three Kings
   Dungeon                       O Come, O Come, Emmanuel
   Clock tower                   Carol of the Bells
-  Dracula's keep and fight      Jingle Bells in C minor
+  Dracula's keep and Santa      Good King Wenceslas in D minor
+  Krampus fight                 Dance of the Sugar Plum Fairy
+  Credits                       Silent Night
 
-The soundtrack edition retains the original sound effects, stage-clear
-cues, and credits music. The original-audio edition also retains the
-silent stock title screen. The game progresses past the Phantom Bat,
-through Dracula and the credits, and into the second quest.
+The soundtrack edition retains the original sound effects and
+stage-clear cues. The original-audio edition keeps the original score,
+including the credits and the silent stock title screen. The game
+progresses past the Phantom Bat, through Dracula and the credits, and
+into the second quest.
