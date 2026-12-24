@@ -1,10 +1,12 @@
-![Castlevania Christmas v1.0 gameplay preview](media/castlevania-christmas-v1.0.gif)
+![Castlevania Christmas gameplay preview](media/castlevania-christmas-v1.0.gif)
 
-# Castlevania Christmas v1.0
+# Castlevania Christmas v1.1
 
 A full-game Christmas ROM hack for *Castlevania* on NES. All six blocks and 18 stages have holiday graphics, from the snowy courtyard and candlelit castle to Santa Dracula and Krampus.
 
-[Download v1.0](https://github.com/RetchERez/castlevania-christmas/releases/tag/v1.0)
+[Download v1.1](https://github.com/RetchERez/castlevania-christmas/releases/tag/v1.1)
+
+Version 1.1 fixes the carol edition’s boss music. “Carol of the Bells” now plays for Phantom Bat, Medusa, the yeti mummies, Frankenstein and Igor, and Death.
 
 ## Choose an edition
 

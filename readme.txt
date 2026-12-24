@@ -1,5 +1,10 @@
-Castlevania Christmas v1.0
+Castlevania Christmas v1.1
 Full NES game
+
+v1.1 fixes the carol edition's boss music. Phantom Bat, Medusa, the
+yeti mummies, Frankenstein and Igor, and Death all play Carol of the
+Bells. Santa Dracula and Krampus have their own tracks, and Silent
+Night plays over the credits.
 
 Apply one IPS patch to a fresh, headered Castlevania (USA) PRG0 NES ROM.
 Choose Castlevania Christmas.ips for the carol soundtrack or
