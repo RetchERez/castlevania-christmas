@@ -28,3 +28,7 @@ Apply one IPS patch to a clean, headered *Castlevania (USA)* PRG0 NES ROM. Open 
 | ![Simon looks up at the castle](media/castle-intro.png) | ![The Christmas title screen](media/title.png) |
 
 [All stage entrances](media/all-stage-entrances.png) · [Subweapon close-ups](media/subweapons.png)
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
